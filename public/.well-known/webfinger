@@ -1,0 +1,20 @@
+{
+  "subject": "acct:xiupos@xiupos.net",
+  "aliases": ["https://mk.xiupos.net/@xiupos", "https://mk.xiupos.net/users/8v6ku4clow"],
+  "links": [
+    {
+      "rel": "self",
+      "type": "application/activity+json",
+      "href": "https://mk.xiupos.net/users/8v6ku4clow"
+    },
+    {
+      "rel": "http://webfinger.net/rel/profile-page",
+      "type": "text/html",
+      "href": "https://mk.xiupos.net/@xiupos"
+    },
+    {
+      "rel": "http://ostatus.org/schema/1.0/subscribe",
+      "template": "https://mk.xiupos.net/authorize-follow?acct={uri}"
+    }
+  ]
+}

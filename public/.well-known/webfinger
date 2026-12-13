@@ -13,6 +13,11 @@
       "href": "https://mk.xiupos.net/@xiupos"
     },
     {
+      "rel": "http://webfinger.net/rel/profile-page",
+      "type": "text/html",
+      "href": "https://xiupos.net"
+    },
+    {
       "rel": "http://ostatus.org/schema/1.0/subscribe",
       "template": "https://mk.xiupos.net/authorize-follow?acct={uri}"
     }

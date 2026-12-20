@@ -3,5 +3,6 @@
 ```
 Keybase     ->  xiupos
 Website     ->  xiupos.net
+Matrix      ->  @xiupos:xiupos.net
 ActivityPub ->  @xiupos@mk.xiupos.net
 ```
